@@ -47,3 +47,7 @@ or
 `softwareupdate -l --CatalogURL "http://su.myorg.com/content/catalogs/others/index-lion-snowleopard-leopard.merged-1.sucatalog"`
 
 If there are no errors, you've successfully configured Reposado and successfully replicated Apple Software Updates.
+
+### More information
+
+More documentation and information is available [here.](https://github.com/wdas/reposado/tree/master/docs)
