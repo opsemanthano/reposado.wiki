@@ -11,7 +11,7 @@
 
 `find /var/folders -name '*curl*'`
 
-This finds the temporary file on the system (in this case Mac OS X Yosemite specific and then rework the following script appropriately:
+This finds the temporary file on the system (in this case Mac OS X Yosemite specific) and then rework the following script appropriately:
 
     while true ; do 
            more /var/folders/y7/7wkspdgd47gdkb6n9zvssrwm0000gn/T/tmpiiEdd_/curl_temp ; sleep 5 ; done
